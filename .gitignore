@@ -1,0 +1,19 @@
+# Environment variables - never commit these
+.env
+**/.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite checkpoints
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# VS Code
+.vscode/
+
+# Virtual environment
+venv/
